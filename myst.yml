@@ -1,0 +1,35 @@
+# MyST project configuration — https://mystmd.org/guide/configuration
+version: 1
+project:
+  title: "Light in Your Hand"
+  subtitle: "How Flashlights Work and How to Choose One"
+  authors:
+    - name: Dr. Ernesto Lee
+  description: "Light in Your Hand"
+  keywords: []
+  license: CC-BY-4.0
+  open_access: true
+  github: https://github.com/liquid-books/flashlights
+  numbering:
+    heading_1: true
+    heading_2: true
+    heading_3: true
+    figure: true
+    table: true
+    equation: true
+  exports:
+    - format: pdf
+  # Table of contents — append one entry per chapter, keeping this indentation.
+  toc:
+    - file: index.md
+    - file: chapters/ch01-flashlights.md
+      title: "Chapter 1: The Flashlight"
+
+site:
+  template: book-theme
+  title: "Light in Your Hand"
+  options:
+    logo_text: "Light in Your Hand"
+    logo_url: "/"
+  parts:
+    primary_sidebar_footer: primary-sidebar-footer.md
